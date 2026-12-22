@@ -15,7 +15,9 @@ An undergraduate student from China majoring in Software Engineering. Aslo, a XD
 | Projects                                                     | Description                       |
 |--------------------------------------------------------------|-----------------------------------|
 | [traintime_pda](https://github.com/BenderBlog/traintime_pda) | 开源的西电学生信息查询软件，包括课表查询、成绩查询、电费查询等功能。 |
-| [Gane](https://github.com/hazuki-keatsu/gane)                | 使用 Rust 实现的 Go 语言实验性质编译器，目标是更快的长时运行速度。目前正在快速迭代中。 |
+| [Gane](https://github.com/hazuki-keatsu/gane)                | A compiler implementation of Golang programmed by Rust, the second compiler from hazuki. |
+| [for-draw](https://github.com/hazuki-keatsu/for-draw)        | A toy painting compiler programmed by Rust, the third compiler from hazuki. |
+| [xuexitong-ppt-downloader](https://github.com/hazuki-keatsu/xuexitong-ppt-downloader) | A user script for tampermonkey and browser extension for downloading ppt directly from xuexitong. |
 
 <h2>Score:</h2>
 
